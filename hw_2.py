@@ -26,7 +26,7 @@ async def start_handler(message: Message) -> None:
 
 @dp.message(Command("help"))
 async def help_handler(message: Message) -> None:
-    await message.answer("Доступные команды:\n/start — начать\n/help — помощь\n/about — о боте\ncontact — контакты")
+    await message.answer("Доступные команды:\n/start — начать\n/help — помощь\n/about — о боте\n/contact — контакты")
 
 @dp.message(Command("about"))
 async def about_handler(message: Message) -> None:
